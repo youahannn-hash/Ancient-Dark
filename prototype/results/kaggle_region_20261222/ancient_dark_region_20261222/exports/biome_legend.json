@@ -1,0 +1,146 @@
+{
+  "biomes": [
+    {
+      "id": "old_deciduous_forest",
+      "name_en": "Old Deciduous Forest",
+      "name_ru": "Старый лиственный лес",
+      "color": "#55733b",
+      "description": "Temperate broadleaf forest with mature trees, ferns, mosses and small glades.",
+      "stats": {
+        "cells": 103457,
+        "land_fraction": 0.27202475796824793
+      }
+    },
+    {
+      "id": "coniferous_forest",
+      "name_en": "Coniferous Forest",
+      "name_ru": "Хвойный лес",
+      "color": "#304c43",
+      "description": "Cool needle-leaf forest on podzolic soils with moss, boulders and variable density.",
+      "stats": {
+        "cells": 33818,
+        "land_fraction": 0.0889193893595427
+      }
+    },
+    {
+      "id": "meadows",
+      "name_en": "Meadows",
+      "name_ru": "Луга",
+      "color": "#8d9d54",
+      "description": "Fertile open grasslands with flowers, grasses, rare trees and gentle hills.",
+      "stats": {
+        "cells": 58271,
+        "land_fraction": 0.15321490736796714
+      }
+    },
+    {
+      "id": "steppe",
+      "name_en": "Steppe",
+      "name_ru": "Степь",
+      "color": "#b09a5e",
+      "description": "Dry open country with dark fertile soils, tall grasses and sparse shrubs.",
+      "stats": {
+        "cells": 49585,
+        "land_fraction": 0.1303763652904644
+      }
+    },
+    {
+      "id": "rocky_highland",
+      "name_en": "Rocky Highland",
+      "name_ru": "Каменистое нагорье",
+      "color": "#8e8578",
+      "description": "High rocky slopes and crests with thin soils, cliffs and sparse vegetation.",
+      "stats": {
+        "cells": 48322,
+        "land_fraction": 0.12705549508048444
+      }
+    },
+    {
+      "id": "mountain_valley",
+      "name_en": "Mountain Valley",
+      "name_ru": "Горная долина",
+      "color": "#657e66",
+      "description": "Sheltered high valleys with conifers, meadows, streams and small ponds.",
+      "stats": {
+        "cells": 26019,
+        "land_fraction": 0.06841308154668939
+      }
+    },
+    {
+      "id": "peat_bog",
+      "name_en": "Peat Bog",
+      "name_ru": "Торфяное болото",
+      "color": "#61573a",
+      "description": "Wet low peatland with mosses, bog plants, pools and scattered stunted trees.",
+      "stats": {
+        "cells": 16734,
+        "land_fraction": 0.043999558269045703
+      }
+    },
+    {
+      "id": "swamp_forest",
+      "name_en": "Swamp Forest",
+      "name_ru": "Заболоченный лес",
+      "color": "#3d5849",
+      "description": "Waterlogged lowland forest with alder, willow, shallow channels and moss.",
+      "stats": {
+        "cells": 13691,
+        "land_fraction": 0.03599844342425629
+      }
+    },
+    {
+      "id": "ancient_forest",
+      "name_en": "Ancient Forest",
+      "name_ru": "Древний лес",
+      "color": "#334c32",
+      "description": "Rare old-growth relict forest with giant trees, unusual density and ancient humus.",
+      "stats": {
+        "cells": 19016,
+        "land_fraction": 0.04999973706490816
+      }
+    },
+    {
+      "id": "corrupted_lands",
+      "name_en": "Corrupted Lands",
+      "name_ru": "Искажённые земли",
+      "color": "#70567a",
+      "description": "Rare lands changed by an old catastrophe: altered soils, mineral growths and deformed plants.",
+      "stats": {
+        "cells": 11409,
+        "land_fraction": 0.029998264628393834
+      }
+    }
+  ],
+  "landforms": [
+    {
+      "id": "water",
+      "name_en": "Water",
+      "color": "#2a5360"
+    },
+    {
+      "id": "plain",
+      "name_en": "Lowland plain",
+      "color": "#788a58"
+    },
+    {
+      "id": "hills",
+      "name_en": "Rolling hills",
+      "color": "#8f8a61"
+    },
+    {
+      "id": "mountain_valley",
+      "name_en": "Mountain valley",
+      "color": "#6d8168"
+    },
+    {
+      "id": "rocky_highland",
+      "name_en": "Rocky highland",
+      "color": "#9a9184"
+    },
+    {
+      "id": "wetland_basin",
+      "name_en": "Wetland basin",
+      "color": "#56634c"
+    }
+  ]
+}

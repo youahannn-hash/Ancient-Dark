@@ -1,0 +1,698 @@
+{
+  "counts": {
+    "soils": 10,
+    "rocks": 7,
+    "surfaces": 7,
+    "total": 24
+  },
+  "materials": [
+    {
+      "id": "forest_soil",
+      "namespaced_id": "ancientdark:forest_soil",
+      "kind": "soil",
+      "name_en": "Forest Soil",
+      "name_ru": "Лесная почва",
+      "map_color": "#4b3723",
+      "palette": [
+        "#1e170f",
+        "#322517",
+        "#463320",
+        "#5b442a",
+        "#74593a",
+        "#8a6a46"
+      ],
+      "accents": [
+        "#8a5528",
+        "#b17a37",
+        "#6e3c1c"
+      ],
+      "properties": {
+        "fertility": 0.84,
+        "moisture": 0.62,
+        "organic": 0.72,
+        "drainage": 0.55,
+        "acidity": 0.45
+      },
+      "texture": "textures/blocks/forest_soil.png"
+    },
+    {
+      "id": "chernozem",
+      "namespaced_id": "ancientdark:chernozem",
+      "kind": "soil",
+      "name_en": "Chernozem",
+      "name_ru": "Чернозём",
+      "map_color": "#2c251c",
+      "palette": [
+        "#13100d",
+        "#1f1b16",
+        "#2c261e",
+        "#3a3126",
+        "#4b3e2e"
+      ],
+      "accents": [
+        "#6d604b",
+        "#8d7c5f"
+      ],
+      "properties": {
+        "fertility": 0.97,
+        "moisture": 0.64,
+        "organic": 0.94,
+        "drainage": 0.62,
+        "acidity": 0.18
+      },
+      "texture": "textures/blocks/chernozem.png"
+    },
+    {
+      "id": "loam",
+      "namespaced_id": "ancientdark:loam",
+      "kind": "soil",
+      "name_en": "Loam",
+      "name_ru": "Суглинок",
+      "map_color": "#6f553a",
+      "palette": [
+        "#372a1c",
+        "#4c3a26",
+        "#614c31",
+        "#755d3e",
+        "#896e4b",
+        "#9c815c"
+      ],
+      "accents": [
+        "#8e8170",
+        "#a69a85"
+      ],
+      "properties": {
+        "fertility": 0.76,
+        "moisture": 0.56,
+        "organic": 0.52,
+        "drainage": 0.7,
+        "acidity": 0.35
+      },
+      "texture": "textures/blocks/loam.png"
+    },
+    {
+      "id": "sandy_soil",
+      "namespaced_id": "ancientdark:sandy_soil",
+      "kind": "soil",
+      "name_en": "Sandy Soil",
+      "name_ru": "Песчаная почва",
+      "map_color": "#b8a173",
+      "palette": [
+        "#7f6b49",
+        "#988158",
+        "#b0996d",
+        "#c5b183",
+        "#d9c79a",
+        "#e5d8b1"
+      ],
+      "accents": [
+        "#f0e6c9",
+        "#c4b087"
+      ],
+      "properties": {
+        "fertility": 0.24,
+        "moisture": 0.22,
+        "organic": 0.16,
+        "drainage": 0.96,
+        "acidity": 0.3
+      },
+      "texture": "textures/blocks/sandy_soil.png"
+    },
+    {
+      "id": "peat",
+      "namespaced_id": "ancientdark:peat",
+      "kind": "soil",
+      "name_en": "Peat",
+      "name_ru": "Торф",
+      "map_color": "#35281a",
+      "palette": [
+        "#15110d",
+        "#241b14",
+        "#35271b",
+        "#463422",
+        "#57422b",
+        "#6b5438"
+      ],
+      "accents": [
+        "#786345",
+        "#4f3e2b",
+        "#211a13"
+      ],
+      "properties": {
+        "fertility": 0.34,
+        "moisture": 0.97,
+        "organic": 0.91,
+        "drainage": 0.08,
+        "acidity": 0.82
+      },
+      "texture": "textures/blocks/peat.png"
+    },
+    {
+      "id": "clay_soil",
+      "namespaced_id": "ancientdark:clay_soil",
+      "kind": "soil",
+      "name_en": "Clay Soil",
+      "name_ru": "Глинистая почва",
+      "map_color": "#696762",
+      "palette": [
+        "#383835",
+        "#4e4e4a",
+        "#64635e",
+        "#7a7872",
+        "#908e85",
+        "#a6a297"
+      ],
+      "accents": [
+        "#b0ada1",
+        "#4f4d48"
+      ],
+      "properties": {
+        "fertility": 0.58,
+        "moisture": 0.68,
+        "organic": 0.34,
+        "drainage": 0.22,
+        "acidity": 0.4
+      },
+      "texture": "textures/blocks/clay_soil.png"
+    },
+    {
+      "id": "rocky_soil",
+      "namespaced_id": "ancientdark:rocky_soil",
+      "kind": "soil",
+      "name_en": "Rocky Soil",
+      "name_ru": "Каменистый грунт",
+      "map_color": "#615747",
+      "palette": [
+        "#302b25",
+        "#463f35",
+        "#5b5245",
+        "#716655",
+        "#877a65",
+        "#9d8f77"
+      ],
+      "accents": [
+        "#9d9485",
+        "#7a7266",
+        "#b3a994"
+      ],
+      "properties": {
+        "fertility": 0.18,
+        "moisture": 0.32,
+        "organic": 0.2,
+        "drainage": 0.85,
+        "acidity": 0.38
+      },
+      "texture": "textures/blocks/rocky_soil.png"
+    },
+    {
+      "id": "corrupted_soil",
+      "namespaced_id": "ancientdark:corrupted_soil",
+      "kind": "soil",
+      "name_en": "Corrupted Soil",
+      "name_ru": "Искажённая почва",
+      "map_color": "#4b374c",
+      "palette": [
+        "#1a131b",
+        "#2b2030",
+        "#3e2e42",
+        "#523e50",
+        "#685560",
+        "#7e6b70"
+      ],
+      "accents": [
+        "#a66e3d",
+        "#7e4a64",
+        "#c99455",
+        "#3a2e3b"
+      ],
+      "properties": {
+        "fertility": 0.08,
+        "moisture": 0.44,
+        "organic": 0.22,
+        "drainage": 0.42,
+        "acidity": 0.76,
+        "corruption": 1.0
+      },
+      "texture": "textures/blocks/corrupted_soil.png"
+    },
+    {
+      "id": "podzolic_soil",
+      "namespaced_id": "ancientdark:podzolic_soil",
+      "kind": "soil",
+      "name_en": "Podzolic Soil",
+      "name_ru": "Подзолистая почва",
+      "map_color": "#796c58",
+      "palette": [
+        "#2f2a23",
+        "#433d32",
+        "#585144",
+        "#706858",
+        "#8d826d",
+        "#a99c85",
+        "#8a5438"
+      ],
+      "accents": [
+        "#b8ad96",
+        "#985d3e",
+        "#d0c5ad"
+      ],
+      "properties": {
+        "fertility": 0.42,
+        "moisture": 0.57,
+        "organic": 0.48,
+        "drainage": 0.5,
+        "acidity": 0.76
+      },
+      "texture": "textures/blocks/podzolic_soil.png"
+    },
+    {
+      "id": "ancient_forest_soil",
+      "namespaced_id": "ancientdark:ancient_forest_soil",
+      "kind": "soil",
+      "name_en": "Ancient Forest Soil",
+      "name_ru": "Почва древнего леса",
+      "map_color": "#3b3e24",
+      "palette": [
+        "#17180e",
+        "#242716",
+        "#32371e",
+        "#434629",
+        "#55542f",
+        "#665b38",
+        "#777044"
+      ],
+      "accents": [
+        "#8d7f4c",
+        "#b3a15e",
+        "#4c6439",
+        "#2c3a22"
+      ],
+      "properties": {
+        "fertility": 0.88,
+        "moisture": 0.73,
+        "organic": 0.83,
+        "drainage": 0.46,
+        "acidity": 0.48,
+        "ancient": 0.93
+      },
+      "texture": "textures/blocks/ancient_forest_soil.png"
+    },
+    {
+      "id": "granite",
+      "namespaced_id": "ancientdark:granite",
+      "kind": "rock",
+      "name_en": "Granite",
+      "name_ru": "Гранит",
+      "map_color": "#867b75",
+      "palette": [
+        "#383331",
+        "#4f4844",
+        "#68605b",
+        "#827873",
+        "#9a8f88",
+        "#b6aba1",
+        "#c7a39a"
+      ],
+      "accents": [
+        "#d8b3aa",
+        "#2d2a28",
+        "#e2d7ca"
+      ],
+      "properties": {
+        "hardness": 0.82,
+        "density": 2.7,
+        "weathering": 0.28,
+        "intrusive": 1.0
+      },
+      "texture": "textures/blocks/granite.png"
+    },
+    {
+      "id": "limestone",
+      "namespaced_id": "ancientdark:limestone",
+      "kind": "rock",
+      "name_en": "Limestone",
+      "name_ru": "Известняк",
+      "map_color": "#b2a98f",
+      "palette": [
+        "#625c4d",
+        "#7c7663",
+        "#969079",
+        "#afa78e",
+        "#c4bca1",
+        "#d8cfb4"
+      ],
+      "accents": [
+        "#e2d8bd",
+        "#807764",
+        "#6d604c"
+      ],
+      "properties": {
+        "hardness": 0.48,
+        "density": 2.55,
+        "weathering": 0.44,
+        "sedimentary": 1.0
+      },
+      "texture": "textures/blocks/limestone.png"
+    },
+    {
+      "id": "sandstone",
+      "namespaced_id": "ancientdark:sandstone",
+      "kind": "rock",
+      "name_en": "Sandstone",
+      "name_ru": "Песчаник",
+      "map_color": "#ac8554",
+      "palette": [
+        "#5d4024",
+        "#795530",
+        "#946a3d",
+        "#ae824c",
+        "#c69b61",
+        "#d9b076"
+      ],
+      "accents": [
+        "#e0c18d",
+        "#7e633c"
+      ],
+      "properties": {
+        "hardness": 0.56,
+        "density": 2.35,
+        "weathering": 0.48,
+        "sedimentary": 1.0
+      },
+      "texture": "textures/blocks/sandstone.png"
+    },
+    {
+      "id": "slate",
+      "namespaced_id": "ancientdark:slate",
+      "kind": "rock",
+      "name_en": "Slate",
+      "name_ru": "Сланец",
+      "map_color": "#48565f",
+      "palette": [
+        "#1e272e",
+        "#2d3941",
+        "#3d4b54",
+        "#4e5e67",
+        "#60717a",
+        "#74858c"
+      ],
+      "accents": [
+        "#96a7ab",
+        "#263238",
+        "#738489"
+      ],
+      "properties": {
+        "hardness": 0.64,
+        "density": 2.75,
+        "weathering": 0.34,
+        "metamorphic": 1.0
+      },
+      "texture": "textures/blocks/slate.png"
+    },
+    {
+      "id": "basalt",
+      "namespaced_id": "ancientdark:basalt",
+      "kind": "rock",
+      "name_en": "Basalt",
+      "name_ru": "Базальт",
+      "map_color": "#33393c",
+      "palette": [
+        "#111416",
+        "#1d2225",
+        "#2b3135",
+        "#3a4145",
+        "#4a5154",
+        "#5b6365"
+      ],
+      "accents": [
+        "#6d7576",
+        "#090b0c",
+        "#4c5355"
+      ],
+      "properties": {
+        "hardness": 0.88,
+        "density": 3.0,
+        "weathering": 0.22,
+        "volcanic": 1.0
+      },
+      "texture": "textures/blocks/basalt.png"
+    },
+    {
+      "id": "ancient_stone",
+      "namespaced_id": "ancientdark:ancient_stone",
+      "kind": "rock",
+      "name_en": "Ancient Stone",
+      "name_ru": "Древний камень",
+      "map_color": "#425b53",
+      "palette": [
+        "#19241f",
+        "#273731",
+        "#384b44",
+        "#4b6058",
+        "#5f756b",
+        "#768a7d",
+        "#8e9b88"
+      ],
+      "accents": [
+        "#8faf99",
+        "#8a7a4d",
+        "#a6b8a2",
+        "#243b34"
+      ],
+      "properties": {
+        "hardness": 0.93,
+        "density": 2.9,
+        "weathering": 0.16,
+        "ancient": 1.0
+      },
+      "texture": "textures/blocks/ancient_stone.png"
+    },
+    {
+      "id": "corrupted_stone",
+      "namespaced_id": "ancientdark:corrupted_stone",
+      "kind": "rock",
+      "name_en": "Corrupted Stone",
+      "name_ru": "Искажённый камень",
+      "map_color": "#4d4057",
+      "palette": [
+        "#17141b",
+        "#26202e",
+        "#372f40",
+        "#493e53",
+        "#5b4d66",
+        "#6e5c76",
+        "#8a5c7b"
+      ],
+      "accents": [
+        "#b87a45",
+        "#8b4e79",
+        "#d39b55",
+        "#30283d"
+      ],
+      "properties": {
+        "hardness": 0.84,
+        "density": 2.85,
+        "weathering": 0.25,
+        "corruption": 1.0
+      },
+      "texture": "textures/blocks/corrupted_stone.png"
+    },
+    {
+      "id": "river_sand",
+      "namespaced_id": "ancientdark:river_sand",
+      "kind": "surface",
+      "name_en": "River Sand",
+      "name_ru": "Речной песок",
+      "map_color": "#c2ae87",
+      "palette": [
+        "#7f7058",
+        "#978565",
+        "#ad9874",
+        "#c0aa82",
+        "#d0ba90",
+        "#dfcda5"
+      ],
+      "accents": [
+        "#eee1c2",
+        "#a58f6a"
+      ],
+      "properties": {
+        "cover": "sand",
+        "fertility": 0.1,
+        "moisture": 0.38,
+        "drainage": 0.95
+      },
+      "texture": "textures/blocks/river_sand.png"
+    },
+    {
+      "id": "wet_silt",
+      "namespaced_id": "ancientdark:wet_silt",
+      "kind": "surface",
+      "name_en": "Wet Silt",
+      "name_ru": "Влажный ил",
+      "map_color": "#4d4335",
+      "palette": [
+        "#211d18",
+        "#302a21",
+        "#40372b",
+        "#504536",
+        "#615443",
+        "#73654f"
+      ],
+      "accents": [
+        "#7b6b54",
+        "#2a241c",
+        "#95866d"
+      ],
+      "properties": {
+        "cover": "silt",
+        "fertility": 0.62,
+        "moisture": 0.98,
+        "drainage": 0.05
+      },
+      "texture": "textures/blocks/wet_silt.png"
+    },
+    {
+      "id": "stone_chips",
+      "namespaced_id": "ancientdark:stone_chips",
+      "kind": "surface",
+      "name_en": "Stone Chips",
+      "name_ru": "Каменная крошка",
+      "map_color": "#766d60",
+      "palette": [
+        "#39352f",
+        "#4f4941",
+        "#655e53",
+        "#7b7264",
+        "#918675",
+        "#a69a87"
+      ],
+      "accents": [
+        "#b6ad9d",
+        "#8a8072",
+        "#524b42"
+      ],
+      "properties": {
+        "cover": "rubble",
+        "fertility": 0.05,
+        "moisture": 0.15,
+        "drainage": 1.0
+      },
+      "texture": "textures/blocks/stone_chips.png"
+    },
+    {
+      "id": "forest_litter",
+      "namespaced_id": "ancientdark:forest_litter",
+      "kind": "surface",
+      "name_en": "Forest Litter",
+      "name_ru": "Лесная подстилка",
+      "map_color": "#69482a",
+      "palette": [
+        "#21180f",
+        "#322315",
+        "#44301c",
+        "#583e23",
+        "#6c4b2a",
+        "#835a31"
+      ],
+      "accents": [
+        "#a3652c",
+        "#c58a3e",
+        "#7e4922",
+        "#4b6332",
+        "#5d381c"
+      ],
+      "properties": {
+        "cover": "litter",
+        "fertility": 0.78,
+        "moisture": 0.66,
+        "drainage": 0.4
+      },
+      "texture": "textures/blocks/forest_litter.png"
+    },
+    {
+      "id": "moss",
+      "namespaced_id": "ancientdark:moss",
+      "kind": "surface",
+      "name_en": "Moss",
+      "name_ru": "Мох",
+      "map_color": "#3e5830",
+      "palette": [
+        "#162411",
+        "#23351a",
+        "#324925",
+        "#425d31",
+        "#55723e",
+        "#68874d"
+      ],
+      "accents": [
+        "#7d9b58",
+        "#8aa35e",
+        "#1f3017"
+      ],
+      "properties": {
+        "cover": "moss",
+        "fertility": 0.5,
+        "moisture": 0.9,
+        "drainage": 0.18
+      },
+      "texture": "textures/blocks/moss.png"
+    },
+    {
+      "id": "dry_earth",
+      "namespaced_id": "ancientdark:dry_earth",
+      "kind": "surface",
+      "name_en": "Dry Earth",
+      "name_ru": "Сухая земля",
+      "map_color": "#b09a77",
+      "palette": [
+        "#6c5a3f",
+        "#847050",
+        "#9b8562",
+        "#b19a74",
+        "#c7b089",
+        "#dcc7a0"
+      ],
+      "accents": [
+        "#e6d6b4",
+        "#8b7757",
+        "#5f4d37"
+      ],
+      "properties": {
+        "cover": "dry",
+        "fertility": 0.32,
+        "moisture": 0.12,
+        "drainage": 0.88
+      },
+      "texture": "textures/blocks/dry_earth.png"
+    },
+    {
+      "id": "wet_earth",
+      "namespaced_id": "ancientdark:wet_earth",
+      "kind": "surface",
+      "name_en": "Wet Earth",
+      "name_ru": "Влажная земля",
+      "map_color": "#3a2f24",
+      "palette": [
+        "#17130e",
+        "#251d15",
+        "#35291d",
+        "#463728",
+        "#574534",
+        "#695542"
+      ],
+      "accents": [
+        "#7d6a52",
+        "#211a13",
+        "#9a886c"
+      ],
+      "properties": {
+        "cover": "wet",
+        "fertility": 0.54,
+        "moisture": 1.0,
+        "drainage": 0.02
+      },
+      "texture": "textures/blocks/wet_earth.png"
+    }
+  ]
+}

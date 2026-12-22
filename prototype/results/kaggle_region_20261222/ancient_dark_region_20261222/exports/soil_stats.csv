@@ -1,0 +1,11 @@
+id,name_en,name_ru,cells,land_fraction,map_color
+forest_soil,Forest Soil,Лесная почва,110539,0.29064582117258536,#4b3723
+chernozem,Chernozem,Чернозём,49039,0.12894073968900038,#2c251c
+loam,Loam,Суглинок,40375,0.10616004333170313,#6f553a
+sandy_soil,Sandy Soil,Песчаная почва,30038,0.07898044288786871,#b8a173
+peat,Peat,Торф,21800,0.05731985002182361,#35281a
+clay_soil,Clay Soil,Глинистая почва,8680,0.022822765971992155,#696762
+rocky_soil,Rocky Soil,Каменистый грунт,59949,0.1576269582090965,#615747
+corrupted_soil,Corrupted Soil,Искажённая почва,11409,0.029998264628393834,#4b374c
+podzolic_soil,Podzolic Soil,Подзолистая почва,29477,0.07750537702262819,#796c58
+ancient_forest_soil,Ancient Forest Soil,Почва древнего леса,19016,0.04999973706490816,#3b3e24

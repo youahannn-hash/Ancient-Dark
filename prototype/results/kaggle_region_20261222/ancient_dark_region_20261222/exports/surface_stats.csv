@@ -1,0 +1,8 @@
+id,name_en,name_ru,cells,land_fraction,map_color
+river_sand,River Sand,Речной песок,2393,0.006292036747808436,#c2ae87
+wet_silt,Wet Silt,Влажный ил,5548,0.014587638895462267,#4d4335
+stone_chips,Stone Chips,Каменная крошка,53061,0.139515989082935,#766d60
+forest_litter,Forest Litter,Лесная подстилка,78920,0.2075083744826752,#69482a
+moss,Moss,Мох,85271,0.2242073821656386,#3e5830
+dry_earth,Dry Earth,Сухая земля,42690,0.11224699070787385,#b09a77
+wet_earth,Wet Earth,Влажная земля,24266,0.0638038293866776,#3a2f24

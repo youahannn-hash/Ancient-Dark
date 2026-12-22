@@ -1,0 +1,414 @@
+{
+  "project": "Ancient Dark",
+  "prototype": "procedural regional world generation",
+  "seed": 20261222,
+  "fingerprint": "1d670e05dc40008c523f21c73caf213dff116fbc9a54499169f19b93f834f988",
+  "grid": {
+    "cells": 640,
+    "cell_size_blocks": 4,
+    "region_blocks": 2560,
+    "height_min_blocks": 63,
+    "height_max_blocks": 224
+  },
+  "config": {
+    "seed": 20261222,
+    "size": 640,
+    "cell_size_blocks": 4,
+    "min_height_blocks": 63,
+    "max_height_blocks": 224,
+    "mountain_strength": 1.0,
+    "hill_frequency": 1.0,
+    "forest_density": 1.0,
+    "humidity_bias": 0.0,
+    "temperature_bias": 0.0,
+    "biome_frequency": 1.0,
+    "water_amount": 1.0,
+    "river_threshold_fraction": 0.007,
+    "lake_min_area_fraction": 0.0006,
+    "lake_min_depth": 0.04,
+    "wetland_fraction": 0.08,
+    "peat_bog_share": 0.55,
+    "mountain_valley_share": 0.35,
+    "ancient_forest_fraction": 0.05,
+    "corrupted_land_fraction": 0.03,
+    "geomorphology_seed_offset": 0
+  },
+  "timings_seconds": {
+    "generation": 18.608937902000008,
+    "export_and_materials": 3.5652563740000005,
+    "maps": 12.472631304999993,
+    "3d_overview": 4.724109179999999,
+    "biome_plates": 15.233262691999983,
+    "total_before_summary": 55.074385095
+  },
+  "climate_summary": {
+    "temperature_c": {
+      "mean": 7.252312183380127,
+      "min": -3.198521614074707,
+      "max": 15.36434555053711
+    },
+    "humidity": {
+      "mean": 0.6495682597160339,
+      "min": 0.23520304262638092,
+      "max": 1.0
+    },
+    "aridity": {
+      "mean": 0.34951508045196533,
+      "min": 0.0,
+      "max": 0.6845170855522156
+    },
+    "elevation_blocks": {
+      "mean": 114.00665283203125,
+      "min": 63.0,
+      "max": 224.0
+    }
+  },
+  "hydrology": {
+    "lake_cells": 19042,
+    "river_cells": 10236,
+    "water_fraction": 0.0714794921875,
+    "lake_count": 9,
+    "max_flow_accumulation": 190527
+  },
+  "biomes": {
+    "old_deciduous_forest": {
+      "cells": 103457,
+      "land_fraction": 0.27202475796824793
+    },
+    "coniferous_forest": {
+      "cells": 33818,
+      "land_fraction": 0.0889193893595427
+    },
+    "meadows": {
+      "cells": 58271,
+      "land_fraction": 0.15321490736796714
+    },
+    "steppe": {
+      "cells": 49585,
+      "land_fraction": 0.1303763652904644
+    },
+    "rocky_highland": {
+      "cells": 48322,
+      "land_fraction": 0.12705549508048444
+    },
+    "mountain_valley": {
+      "cells": 26019,
+      "land_fraction": 0.06841308154668939
+    },
+    "peat_bog": {
+      "cells": 16734,
+      "land_fraction": 0.043999558269045703
+    },
+    "swamp_forest": {
+      "cells": 13691,
+      "land_fraction": 0.03599844342425629
+    },
+    "ancient_forest": {
+      "cells": 19016,
+      "land_fraction": 0.04999973706490816
+    },
+    "corrupted_lands": {
+      "cells": 11409,
+      "land_fraction": 0.029998264628393834
+    }
+  },
+  "soils": {
+    "forest_soil": {
+      "cells": 110539,
+      "land_fraction": 0.29064582117258536
+    },
+    "chernozem": {
+      "cells": 49039,
+      "land_fraction": 0.12894073968900038
+    },
+    "loam": {
+      "cells": 40375,
+      "land_fraction": 0.10616004333170313
+    },
+    "sandy_soil": {
+      "cells": 30038,
+      "land_fraction": 0.07898044288786871
+    },
+    "peat": {
+      "cells": 21800,
+      "land_fraction": 0.05731985002182361
+    },
+    "clay_soil": {
+      "cells": 8680,
+      "land_fraction": 0.022822765971992155
+    },
+    "rocky_soil": {
+      "cells": 59949,
+      "land_fraction": 0.1576269582090965
+    },
+    "corrupted_soil": {
+      "cells": 11409,
+      "land_fraction": 0.029998264628393834
+    },
+    "podzolic_soil": {
+      "cells": 29477,
+      "land_fraction": 0.07750537702262819
+    },
+    "ancient_forest_soil": {
+      "cells": 19016,
+      "land_fraction": 0.04999973706490816
+    }
+  },
+  "surface_materials": {
+    "river_sand": {
+      "cells": 2393,
+      "land_fraction": 0.006292036747808436
+    },
+    "wet_silt": {
+      "cells": 5548,
+      "land_fraction": 0.014587638895462267
+    },
+    "stone_chips": {
+      "cells": 53061,
+      "land_fraction": 0.139515989082935
+    },
+    "forest_litter": {
+      "cells": 78920,
+      "land_fraction": 0.2075083744826752
+    },
+    "moss": {
+      "cells": 85271,
+      "land_fraction": 0.2242073821656386
+    },
+    "dry_earth": {
+      "cells": 42690,
+      "land_fraction": 0.11224699070787385
+    },
+    "wet_earth": {
+      "cells": 24266,
+      "land_fraction": 0.0638038293866776
+    }
+  },
+  "rocks": {
+    "granite": {
+      "cells": 91784,
+      "land_fraction": 0.241332344697388
+    },
+    "limestone": {
+      "cells": 80770,
+      "land_fraction": 0.21237267368177493
+    },
+    "sandstone": {
+      "cells": 66084,
+      "land_fraction": 0.17375802609367852
+    },
+    "slate": {
+      "cells": 80770,
+      "land_fraction": 0.21237267368177493
+    },
+    "basalt": {
+      "cells": 18357,
+      "land_fraction": 0.04826699480966129
+    },
+    "ancient_stone": {
+      "cells": 29371,
+      "land_fraction": 0.07722666582527438
+    },
+    "corrupted_stone": {
+      "cells": 13186,
+      "land_fraction": 0.03467062121044799
+    }
+  },
+  "vegetation": {
+    "tree_instances": 9327,
+    "species_counts": {
+      "yew": {
+        "name_en": "Yew",
+        "name_ru": "Тис",
+        "instances": 1317
+      },
+      "poplar": {
+        "name_en": "Poplar",
+        "name_ru": "Тополь",
+        "instances": 786
+      },
+      "alder": {
+        "name_en": "Alder",
+        "name_ru": "Ольха",
+        "instances": 716
+      },
+      "rowan": {
+        "name_en": "Rowan",
+        "name_ru": "Рябина",
+        "instances": 1386
+      },
+      "silver_beech": {
+        "name_en": "Silver Beech",
+        "name_ru": "Серебристый бук",
+        "instances": 1071
+      },
+      "black_linden": {
+        "name_en": "Black Linden",
+        "name_ru": "Чёрная липа",
+        "instances": 1543
+      },
+      "mountain_fir": {
+        "name_en": "Mountain Fir",
+        "name_ru": "Горная пихта",
+        "instances": 1006
+      },
+      "stone_pine": {
+        "name_en": "Stone Pine",
+        "name_ru": "Каменная сосна",
+        "instances": 497
+      },
+      "bog_pine": {
+        "name_en": "Bog Pine",
+        "name_ru": "Болотная сосна",
+        "instances": 100
+      },
+      "white_willow": {
+        "name_en": "White Willow",
+        "name_ru": "Белая ива",
+        "instances": 157
+      },
+      "elder_tree": {
+        "name_en": "Elder Tree",
+        "name_ru": "Древо-старейшина",
+        "instances": 70
+      },
+      "giant_yew": {
+        "name_en": "Giant Yew",
+        "name_ru": "Гигантский тис",
+        "instances": 94
+      },
+      "steppe_elm": {
+        "name_en": "Steppe Elm",
+        "name_ru": "Степной вяз",
+        "instances": 245
+      },
+      "juniper": {
+        "name_en": "Juniper",
+        "name_ru": "Можжевельник",
+        "instances": 238
+      },
+      "twisted_rowan": {
+        "name_en": "Twisted Rowan",
+        "name_ru": "Искажённая рябина",
+        "instances": 96
+      },
+      "blight_thorn": {
+        "name_en": "Blight Thorn",
+        "name_ru": "Гнилошип",
+        "instances": 5
+      }
+    },
+    "mean_canopy_by_biome": {
+      "old_deciduous_forest": 0.6587109565734863,
+      "coniferous_forest": 0.5624691247940063,
+      "meadows": 0.14979900419712067,
+      "steppe": 0.06390450894832611,
+      "rocky_highland": 0.08774451911449432,
+      "mountain_valley": 0.5404102206230164,
+      "peat_bog": 0.18294928967952728,
+      "swamp_forest": 0.5791152119636536,
+      "ancient_forest": 0.9368720054626465,
+      "corrupted_lands": 0.12870235741138458
+    }
+  },
+  "materials": {
+    "count": 24,
+    "soils": 10,
+    "rocks": 7,
+    "surface_materials": 7
+  },
+  "files": [
+    "exports/world_arrays.npz",
+    "exports/trees.npz",
+    "config.json",
+    "exports/region_parameters.json",
+    "exports/biome_stats.csv",
+    "exports/biome_legend.json",
+    "exports/soil_stats.csv",
+    "exports/geology_stats.csv",
+    "exports/surface_stats.csv",
+    "exports/vegetation_profiles.json",
+    "textures/blocks/forest_soil.png",
+    "textures/blocks/chernozem.png",
+    "textures/blocks/loam.png",
+    "textures/blocks/sandy_soil.png",
+    "textures/blocks/peat.png",
+    "textures/blocks/clay_soil.png",
+    "textures/blocks/rocky_soil.png",
+    "textures/blocks/corrupted_soil.png",
+    "textures/blocks/podzolic_soil.png",
+    "textures/blocks/ancient_forest_soil.png",
+    "textures/blocks/granite.png",
+    "textures/blocks/limestone.png",
+    "textures/blocks/sandstone.png",
+    "textures/blocks/slate.png",
+    "textures/blocks/basalt.png",
+    "textures/blocks/ancient_stone.png",
+    "textures/blocks/corrupted_stone.png",
+    "textures/blocks/river_sand.png",
+    "textures/blocks/wet_silt.png",
+    "textures/blocks/stone_chips.png",
+    "textures/blocks/forest_litter.png",
+    "textures/blocks/moss.png",
+    "textures/blocks/dry_earth.png",
+    "textures/blocks/wet_earth.png",
+    "exports/materials.json",
+    "exports/materials.csv",
+    "maps/01_heightmap.png",
+    "maps/02_biome_map.png",
+    "maps/03_climate_temperature.png",
+    "maps/04_climate_humidity.png",
+    "maps/05_climate_aridity.png",
+    "maps/06_climate_composite.png",
+    "maps/07_soil_map.png",
+    "maps/08_geology.png",
+    "maps/09_water_map.png",
+    "maps/10_surface_materials.png",
+    "maps/11_canopy_cover.png",
+    "maps/12_landforms.png",
+    "renders/region_3d_python.png",
+    "renders/biomes/01_old_deciduous_forest.png",
+    "renders/biomes/02_coniferous_forest.png",
+    "renders/biomes/03_meadows.png",
+    "renders/biomes/04_steppe.png",
+    "renders/biomes/05_rocky_highland.png",
+    "renders/biomes/06_mountain_valley.png",
+    "renders/biomes/07_peat_bog.png",
+    "renders/biomes/08_swamp_forest.png",
+    "renders/biomes/09_ancient_forest.png",
+    "renders/biomes/10_corrupted_lands.png",
+    "renders/biome_contact_sheet.png",
+    "materials/material_atlas.png"
+  ],
+  "rendered": {
+    "maps": [
+      "maps/01_heightmap.png",
+      "maps/02_biome_map.png",
+      "maps/03_climate_temperature.png",
+      "maps/04_climate_humidity.png",
+      "maps/05_climate_aridity.png",
+      "maps/06_climate_composite.png",
+      "maps/07_soil_map.png",
+      "maps/08_geology.png",
+      "maps/09_water_map.png",
+      "maps/10_surface_materials.png",
+      "maps/11_canopy_cover.png",
+      "maps/12_landforms.png"
+    ],
+    "renders": [
+      "renders/region_3d_python.png"
+    ],
+    "biome_plates": [
+      "renders/biomes/01_old_deciduous_forest.png",
+      "renders/biomes/02_coniferous_forest.png",
+      "renders/biomes/03_meadows.png",
+      "renders/biomes/04_steppe.png",
+      "renders/biomes/05_rocky_highland.png",
+      "renders/biomes/06_mountain_valley.png",
+      "renders/biomes/07_peat_bog.png",
+      "renders/biomes/08_swamp_forest.png",
+      "renders/biomes/09_ancient_forest.png",
+      "renders/biomes/10_corrupted_lands.png"
+    ]
+  }
+}

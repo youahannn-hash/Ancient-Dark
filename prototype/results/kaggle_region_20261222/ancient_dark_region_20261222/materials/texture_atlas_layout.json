@@ -1,0 +1,218 @@
+{
+  "forest_soil": {
+    "namespaced_id": "ancientdark:forest_soil",
+    "row": 0,
+    "column": 0,
+    "u0": 0.0,
+    "v0": 0.0,
+    "u1": 0.125,
+    "v1": 0.3333333333333333
+  },
+  "chernozem": {
+    "namespaced_id": "ancientdark:chernozem",
+    "row": 0,
+    "column": 1,
+    "u0": 0.125,
+    "v0": 0.0,
+    "u1": 0.25,
+    "v1": 0.3333333333333333
+  },
+  "loam": {
+    "namespaced_id": "ancientdark:loam",
+    "row": 0,
+    "column": 2,
+    "u0": 0.25,
+    "v0": 0.0,
+    "u1": 0.375,
+    "v1": 0.3333333333333333
+  },
+  "sandy_soil": {
+    "namespaced_id": "ancientdark:sandy_soil",
+    "row": 0,
+    "column": 3,
+    "u0": 0.375,
+    "v0": 0.0,
+    "u1": 0.5,
+    "v1": 0.3333333333333333
+  },
+  "peat": {
+    "namespaced_id": "ancientdark:peat",
+    "row": 0,
+    "column": 4,
+    "u0": 0.5,
+    "v0": 0.0,
+    "u1": 0.625,
+    "v1": 0.3333333333333333
+  },
+  "clay_soil": {
+    "namespaced_id": "ancientdark:clay_soil",
+    "row": 0,
+    "column": 5,
+    "u0": 0.625,
+    "v0": 0.0,
+    "u1": 0.75,
+    "v1": 0.3333333333333333
+  },
+  "rocky_soil": {
+    "namespaced_id": "ancientdark:rocky_soil",
+    "row": 0,
+    "column": 6,
+    "u0": 0.75,
+    "v0": 0.0,
+    "u1": 0.875,
+    "v1": 0.3333333333333333
+  },
+  "corrupted_soil": {
+    "namespaced_id": "ancientdark:corrupted_soil",
+    "row": 0,
+    "column": 7,
+    "u0": 0.875,
+    "v0": 0.0,
+    "u1": 1.0,
+    "v1": 0.3333333333333333
+  },
+  "podzolic_soil": {
+    "namespaced_id": "ancientdark:podzolic_soil",
+    "row": 1,
+    "column": 0,
+    "u0": 0.0,
+    "v0": 0.3333333333333333,
+    "u1": 0.125,
+    "v1": 0.6666666666666666
+  },
+  "ancient_forest_soil": {
+    "namespaced_id": "ancientdark:ancient_forest_soil",
+    "row": 1,
+    "column": 1,
+    "u0": 0.125,
+    "v0": 0.3333333333333333,
+    "u1": 0.25,
+    "v1": 0.6666666666666666
+  },
+  "granite": {
+    "namespaced_id": "ancientdark:granite",
+    "row": 1,
+    "column": 2,
+    "u0": 0.25,
+    "v0": 0.3333333333333333,
+    "u1": 0.375,
+    "v1": 0.6666666666666666
+  },
+  "limestone": {
+    "namespaced_id": "ancientdark:limestone",
+    "row": 1,
+    "column": 3,
+    "u0": 0.375,
+    "v0": 0.3333333333333333,
+    "u1": 0.5,
+    "v1": 0.6666666666666666
+  },
+  "sandstone": {
+    "namespaced_id": "ancientdark:sandstone",
+    "row": 1,
+    "column": 4,
+    "u0": 0.5,
+    "v0": 0.3333333333333333,
+    "u1": 0.625,
+    "v1": 0.6666666666666666
+  },
+  "slate": {
+    "namespaced_id": "ancientdark:slate",
+    "row": 1,
+    "column": 5,
+    "u0": 0.625,
+    "v0": 0.3333333333333333,
+    "u1": 0.75,
+    "v1": 0.6666666666666666
+  },
+  "basalt": {
+    "namespaced_id": "ancientdark:basalt",
+    "row": 1,
+    "column": 6,
+    "u0": 0.75,
+    "v0": 0.3333333333333333,
+    "u1": 0.875,
+    "v1": 0.6666666666666666
+  },
+  "ancient_stone": {
+    "namespaced_id": "ancientdark:ancient_stone",
+    "row": 1,
+    "column": 7,
+    "u0": 0.875,
+    "v0": 0.3333333333333333,
+    "u1": 1.0,
+    "v1": 0.6666666666666666
+  },
+  "corrupted_stone": {
+    "namespaced_id": "ancientdark:corrupted_stone",
+    "row": 2,
+    "column": 0,
+    "u0": 0.0,
+    "v0": 0.6666666666666666,
+    "u1": 0.125,
+    "v1": 1.0
+  },
+  "river_sand": {
+    "namespaced_id": "ancientdark:river_sand",
+    "row": 2,
+    "column": 1,
+    "u0": 0.125,
+    "v0": 0.6666666666666666,
+    "u1": 0.25,
+    "v1": 1.0
+  },
+  "wet_silt": {
+    "namespaced_id": "ancientdark:wet_silt",
+    "row": 2,
+    "column": 2,
+    "u0": 0.25,
+    "v0": 0.6666666666666666,
+    "u1": 0.375,
+    "v1": 1.0
+  },
+  "stone_chips": {
+    "namespaced_id": "ancientdark:stone_chips",
+    "row": 2,
+    "column": 3,
+    "u0": 0.375,
+    "v0": 0.6666666666666666,
+    "u1": 0.5,
+    "v1": 1.0
+  },
+  "forest_litter": {
+    "namespaced_id": "ancientdark:forest_litter",
+    "row": 2,
+    "column": 4,
+    "u0": 0.5,
+    "v0": 0.6666666666666666,
+    "u1": 0.625,
+    "v1": 1.0
+  },
+  "moss": {
+    "namespaced_id": "ancientdark:moss",
+    "row": 2,
+    "column": 5,
+    "u0": 0.625,
+    "v0": 0.6666666666666666,
+    "u1": 0.75,
+    "v1": 1.0
+  },
+  "dry_earth": {
+    "namespaced_id": "ancientdark:dry_earth",
+    "row": 2,
+    "column": 6,
+    "u0": 0.75,
+    "v0": 0.6666666666666666,
+    "u1": 0.875,
+    "v1": 1.0
+  },
+  "wet_earth": {
+    "namespaced_id": "ancientdark:wet_earth",
+    "row": 2,
+    "column": 7,
+    "u0": 0.875,
+    "v0": 0.6666666666666666,
+    "u1": 1.0,
+    "v1": 1.0
+  }
+}

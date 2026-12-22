@@ -1,0 +1,630 @@
+{
+  "species": [
+    {
+      "id": "yew",
+      "name_en": "Yew",
+      "name_ru": "Тис",
+      "form": "conifer",
+      "height_min": 8,
+      "height_max": 14,
+      "crown_min": 2.2,
+      "crown_max": 3.3,
+      "color": "#1f3628",
+      "accent": "#4d6a4a",
+      "berries": "#b3452f"
+    },
+    {
+      "id": "poplar",
+      "name_en": "Poplar",
+      "name_ru": "Тополь",
+      "form": "columnar",
+      "height_min": 14,
+      "height_max": 24,
+      "crown_min": 2.2,
+      "crown_max": 3.0,
+      "color": "#4e7038",
+      "accent": "#76914f",
+      "berries": null
+    },
+    {
+      "id": "alder",
+      "name_en": "Alder",
+      "name_ru": "Ольха",
+      "form": "broadleaf",
+      "height_min": 9,
+      "height_max": 16,
+      "crown_min": 2.8,
+      "crown_max": 3.8,
+      "color": "#385b3c",
+      "accent": "#5e7f50",
+      "berries": null
+    },
+    {
+      "id": "rowan",
+      "name_en": "Rowan",
+      "name_ru": "Рябина",
+      "form": "broadleaf",
+      "height_min": 6,
+      "height_max": 11,
+      "crown_min": 2.6,
+      "crown_max": 3.8,
+      "color": "#607b3f",
+      "accent": "#8c9f5d",
+      "berries": "#c76434"
+    },
+    {
+      "id": "silver_beech",
+      "name_en": "Silver Beech",
+      "name_ru": "Серебристый бук",
+      "form": "broadleaf",
+      "height_min": 15,
+      "height_max": 23,
+      "crown_min": 4.2,
+      "crown_max": 5.8,
+      "color": "#537248",
+      "accent": "#87a269",
+      "berries": null
+    },
+    {
+      "id": "black_linden",
+      "name_en": "Black Linden",
+      "name_ru": "Чёрная липа",
+      "form": "broadleaf",
+      "height_min": 12,
+      "height_max": 20,
+      "crown_min": 3.8,
+      "crown_max": 5.0,
+      "color": "#445f3a",
+      "accent": "#718a52",
+      "berries": null
+    },
+    {
+      "id": "mountain_fir",
+      "name_en": "Mountain Fir",
+      "name_ru": "Горная пихта",
+      "form": "conifer",
+      "height_min": 15,
+      "height_max": 28,
+      "crown_min": 2.8,
+      "crown_max": 4.0,
+      "color": "#294a40",
+      "accent": "#4a6b5c",
+      "berries": null
+    },
+    {
+      "id": "stone_pine",
+      "name_en": "Stone Pine",
+      "name_ru": "Каменная сосна",
+      "form": "conifer",
+      "height_min": 10,
+      "height_max": 18,
+      "crown_min": 3.0,
+      "crown_max": 4.4,
+      "color": "#365643",
+      "accent": "#5a785f",
+      "berries": null
+    },
+    {
+      "id": "bog_pine",
+      "name_en": "Bog Pine",
+      "name_ru": "Болотная сосна",
+      "form": "conifer",
+      "height_min": 4,
+      "height_max": 9,
+      "crown_min": 1.6,
+      "crown_max": 2.6,
+      "color": "#3c5845",
+      "accent": "#617e61",
+      "berries": null
+    },
+    {
+      "id": "white_willow",
+      "name_en": "White Willow",
+      "name_ru": "Белая ива",
+      "form": "drooping",
+      "height_min": 8,
+      "height_max": 15,
+      "crown_min": 3.5,
+      "crown_max": 5.0,
+      "color": "#5b794b",
+      "accent": "#99aa76",
+      "berries": null
+    },
+    {
+      "id": "elder_tree",
+      "name_en": "Elder Tree",
+      "name_ru": "Древо-старейшина",
+      "form": "ancient",
+      "height_min": 23,
+      "height_max": 36,
+      "crown_min": 5.8,
+      "crown_max": 8.0,
+      "color": "#3d5935",
+      "accent": "#869a58",
+      "berries": "#d7b05a"
+    },
+    {
+      "id": "giant_yew",
+      "name_en": "Giant Yew",
+      "name_ru": "Гигантский тис",
+      "form": "ancient",
+      "height_min": 18,
+      "height_max": 30,
+      "crown_min": 4.0,
+      "crown_max": 6.0,
+      "color": "#1d362a",
+      "accent": "#526e50",
+      "berries": "#c25a3b"
+    },
+    {
+      "id": "steppe_elm",
+      "name_en": "Steppe Elm",
+      "name_ru": "Степной вяз",
+      "form": "broadleaf",
+      "height_min": 6,
+      "height_max": 12,
+      "crown_min": 2.4,
+      "crown_max": 3.8,
+      "color": "#627243",
+      "accent": "#8d9a68",
+      "berries": null
+    },
+    {
+      "id": "juniper",
+      "name_en": "Juniper",
+      "name_ru": "Можжевельник",
+      "form": "shrub",
+      "height_min": 2,
+      "height_max": 5,
+      "crown_min": 1.0,
+      "crown_max": 1.8,
+      "color": "#3a5245",
+      "accent": "#6b826c",
+      "berries": null
+    },
+    {
+      "id": "twisted_rowan",
+      "name_en": "Twisted Rowan",
+      "name_ru": "Искажённая рябина",
+      "form": "twisted",
+      "height_min": 3,
+      "height_max": 7,
+      "crown_min": 1.6,
+      "crown_max": 2.6,
+      "color": "#6a5b3f",
+      "accent": "#8f7c59",
+      "berries": "#9b4f56"
+    },
+    {
+      "id": "blight_thorn",
+      "name_en": "Blight Thorn",
+      "name_ru": "Гнилошип",
+      "form": "thorn",
+      "height_min": 1,
+      "height_max": 4,
+      "crown_min": 1.2,
+      "crown_max": 2.0,
+      "color": "#4f3d49",
+      "accent": "#7a5c78",
+      "berries": "#b67b43"
+    }
+  ],
+  "understory": [
+    {
+      "id": "fern",
+      "name_en": "Fern",
+      "color": "#4f6b35",
+      "form": "fern",
+      "height": [
+        0.7,
+        1.2
+      ]
+    },
+    {
+      "id": "moss_carpet",
+      "name_en": "Moss carpet",
+      "color": "#4d6a38",
+      "form": "moss",
+      "height": [
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "id": "wood_anemone",
+      "name_en": "Wood anemone",
+      "color": "#e7e2c8",
+      "form": "flower",
+      "height": [
+        0.3,
+        0.6
+      ]
+    },
+    {
+      "id": "wild_garlic",
+      "name_en": "Wild garlic",
+      "color": "#83934f",
+      "form": "flower",
+      "height": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "id": "bramble",
+      "name_en": "Bramble",
+      "color": "#51472e",
+      "form": "shrub",
+      "height": [
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "tall_grass",
+      "name_en": "Tall grass",
+      "color": "#8d9c60",
+      "form": "grass",
+      "height": [
+        0.6,
+        1.3
+      ]
+    },
+    {
+      "id": "feather_grass",
+      "name_en": "Feather grass",
+      "color": "#b8b386",
+      "form": "grass",
+      "height": [
+        0.5,
+        1.1
+      ]
+    },
+    {
+      "id": "dry_grass",
+      "name_en": "Dry grass",
+      "color": "#a8996c",
+      "form": "grass",
+      "height": [
+        0.3,
+        0.8
+      ]
+    },
+    {
+      "id": "heather",
+      "name_en": "Heather",
+      "color": "#7b5669",
+      "form": "shrub",
+      "height": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "id": "stonecrop",
+      "name_en": "Stonecrop",
+      "color": "#7f8c61",
+      "form": "succulent",
+      "height": [
+        0.1,
+        0.3
+      ]
+    },
+    {
+      "id": "bog_cotton",
+      "name_en": "Bog cotton",
+      "color": "#d7d8c6",
+      "form": "sedge",
+      "height": [
+        0.4,
+        0.9
+      ]
+    },
+    {
+      "id": "sedge",
+      "name_en": "Sedge",
+      "color": "#587054",
+      "form": "grass",
+      "height": [
+        0.4,
+        0.9
+      ]
+    },
+    {
+      "id": "blight_grass",
+      "name_en": "Blight grass",
+      "color": "#6e566b",
+      "form": "grass",
+      "height": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "id": "lichen",
+      "name_en": "Lichen",
+      "color": "#a2ad8e",
+      "form": "lichen",
+      "height": [
+        0.05,
+        0.15
+      ]
+    },
+    {
+      "id": "mushroom",
+      "name_en": "Mushroom",
+      "color": "#b89a6e",
+      "form": "mushroom",
+      "height": [
+        0.2,
+        0.5
+      ]
+    }
+  ],
+  "biomes": {
+    "old_deciduous_forest": {
+      "base_canopy": 0.78,
+      "species": {
+        "silver_beech": 0.28,
+        "black_linden": 0.22,
+        "rowan": 0.15,
+        "poplar": 0.15,
+        "alder": 0.12,
+        "yew": 0.08
+      },
+      "understory": {
+        "fern": 0.28,
+        "moss_carpet": 0.22,
+        "wood_anemone": 0.16,
+        "wild_garlic": 0.12,
+        "bramble": 0.12,
+        "tall_grass": 0.1
+      }
+    },
+    "coniferous_forest": {
+      "base_canopy": 0.72,
+      "species": {
+        "mountain_fir": 0.38,
+        "stone_pine": 0.24,
+        "yew": 0.22,
+        "rowan": 0.1,
+        "silver_beech": 0.06
+      },
+      "understory": {
+        "fern": 0.26,
+        "moss_carpet": 0.3,
+        "bramble": 0.14,
+        "heather": 0.12,
+        "mushroom": 0.1,
+        "tall_grass": 0.08
+      }
+    },
+    "meadows": {
+      "base_canopy": 0.16,
+      "species": {
+        "rowan": 0.4,
+        "silver_beech": 0.2,
+        "steppe_elm": 0.2,
+        "juniper": 0.2
+      },
+      "understory": {
+        "tall_grass": 0.32,
+        "feather_grass": 0.22,
+        "wood_anemone": 0.18,
+        "wild_garlic": 0.12,
+        "dry_grass": 0.1,
+        "bramble": 0.06
+      }
+    },
+    "steppe": {
+      "base_canopy": 0.07,
+      "species": {
+        "steppe_elm": 0.55,
+        "juniper": 0.25,
+        "rowan": 0.2
+      },
+      "understory": {
+        "feather_grass": 0.44,
+        "dry_grass": 0.3,
+        "heather": 0.14,
+        "stonecrop": 0.12
+      }
+    },
+    "rocky_highland": {
+      "base_canopy": 0.18,
+      "species": {
+        "juniper": 0.35,
+        "stone_pine": 0.25,
+        "yew": 0.2,
+        "rowan": 0.2
+      },
+      "understory": {
+        "heather": 0.24,
+        "moss_carpet": 0.2,
+        "stonecrop": 0.28,
+        "fern": 0.14,
+        "lichen": 0.14
+      }
+    },
+    "mountain_valley": {
+      "base_canopy": 0.55,
+      "species": {
+        "mountain_fir": 0.3,
+        "yew": 0.22,
+        "rowan": 0.2,
+        "silver_beech": 0.16,
+        "alder": 0.12
+      },
+      "understory": {
+        "fern": 0.24,
+        "moss_carpet": 0.22,
+        "wild_garlic": 0.16,
+        "tall_grass": 0.18,
+        "bramble": 0.1,
+        "heather": 0.1
+      }
+    },
+    "peat_bog": {
+      "base_canopy": 0.22,
+      "species": {
+        "bog_pine": 0.35,
+        "alder": 0.3,
+        "yew": 0.15,
+        "white_willow": 0.2
+      },
+      "understory": {
+        "bog_cotton": 0.34,
+        "moss_carpet": 0.3,
+        "heather": 0.14,
+        "sedge": 0.14,
+        "fern": 0.08
+      }
+    },
+    "swamp_forest": {
+      "base_canopy": 0.65,
+      "species": {
+        "white_willow": 0.35,
+        "alder": 0.3,
+        "poplar": 0.15,
+        "bog_pine": 0.2
+      },
+      "understory": {
+        "moss_carpet": 0.3,
+        "fern": 0.2,
+        "sedge": 0.22,
+        "bog_cotton": 0.18,
+        "mushroom": 0.1
+      }
+    },
+    "ancient_forest": {
+      "base_canopy": 0.88,
+      "species": {
+        "elder_tree": 0.35,
+        "giant_yew": 0.28,
+        "black_linden": 0.15,
+        "silver_beech": 0.12,
+        "yew": 0.1
+      },
+      "understory": {
+        "fern": 0.24,
+        "moss_carpet": 0.26,
+        "wood_anemone": 0.14,
+        "wild_garlic": 0.16,
+        "bramble": 0.1,
+        "mushroom": 0.1
+      }
+    },
+    "corrupted_lands": {
+      "base_canopy": 0.28,
+      "species": {
+        "twisted_rowan": 0.4,
+        "blight_thorn": 0.3,
+        "juniper": 0.15,
+        "steppe_elm": 0.15
+      },
+      "understory": {
+        "blight_grass": 0.36,
+        "dry_grass": 0.26,
+        "heather": 0.18,
+        "lichen": 0.2
+      }
+    }
+  },
+  "stats": {
+    "tree_instances": 9327,
+    "species_counts": {
+      "yew": {
+        "name_en": "Yew",
+        "name_ru": "Тис",
+        "instances": 1317
+      },
+      "poplar": {
+        "name_en": "Poplar",
+        "name_ru": "Тополь",
+        "instances": 786
+      },
+      "alder": {
+        "name_en": "Alder",
+        "name_ru": "Ольха",
+        "instances": 716
+      },
+      "rowan": {
+        "name_en": "Rowan",
+        "name_ru": "Рябина",
+        "instances": 1386
+      },
+      "silver_beech": {
+        "name_en": "Silver Beech",
+        "name_ru": "Серебристый бук",
+        "instances": 1071
+      },
+      "black_linden": {
+        "name_en": "Black Linden",
+        "name_ru": "Чёрная липа",
+        "instances": 1543
+      },
+      "mountain_fir": {
+        "name_en": "Mountain Fir",
+        "name_ru": "Горная пихта",
+        "instances": 1006
+      },
+      "stone_pine": {
+        "name_en": "Stone Pine",
+        "name_ru": "Каменная сосна",
+        "instances": 497
+      },
+      "bog_pine": {
+        "name_en": "Bog Pine",
+        "name_ru": "Болотная сосна",
+        "instances": 100
+      },
+      "white_willow": {
+        "name_en": "White Willow",
+        "name_ru": "Белая ива",
+        "instances": 157
+      },
+      "elder_tree": {
+        "name_en": "Elder Tree",
+        "name_ru": "Древо-старейшина",
+        "instances": 70
+      },
+      "giant_yew": {
+        "name_en": "Giant Yew",
+        "name_ru": "Гигантский тис",
+        "instances": 94
+      },
+      "steppe_elm": {
+        "name_en": "Steppe Elm",
+        "name_ru": "Степной вяз",
+        "instances": 245
+      },
+      "juniper": {
+        "name_en": "Juniper",
+        "name_ru": "Можжевельник",
+        "instances": 238
+      },
+      "twisted_rowan": {
+        "name_en": "Twisted Rowan",
+        "name_ru": "Искажённая рябина",
+        "instances": 96
+      },
+      "blight_thorn": {
+        "name_en": "Blight Thorn",
+        "name_ru": "Гнилошип",
+        "instances": 5
+      }
+    },
+    "mean_canopy_by_biome": {
+      "old_deciduous_forest": 0.6587109565734863,
+      "coniferous_forest": 0.5624691247940063,
+      "meadows": 0.14979900419712067,
+      "steppe": 0.06390450894832611,
+      "rocky_highland": 0.08774451911449432,
+      "mountain_valley": 0.5404102206230164,
+      "peat_bog": 0.18294928967952728,
+      "swamp_forest": 0.5791152119636536,
+      "ancient_forest": 0.9368720054626465,
+      "corrupted_lands": 0.12870235741138458
+    }
+  }
+}

@@ -1,0 +1,8 @@
+id,name_en,name_ru,cells,land_fraction,map_color
+granite,Granite,Гранит,91784,0.241332344697388,#867b75
+limestone,Limestone,Известняк,80770,0.21237267368177493,#b2a98f
+sandstone,Sandstone,Песчаник,66084,0.17375802609367852,#ac8554
+slate,Slate,Сланец,80770,0.21237267368177493,#48565f
+basalt,Basalt,Базальт,18357,0.04826699480966129,#33393c
+ancient_stone,Ancient Stone,Древний камень,29371,0.07722666582527438,#425b53
+corrupted_stone,Corrupted Stone,Искажённый камень,13186,0.03467062121044799,#4d4057

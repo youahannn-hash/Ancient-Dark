@@ -1,0 +1,25 @@
+id,kind,name_en,name_ru,namespaced_id,map_color,texture
+forest_soil,soil,Forest Soil,Лесная почва,ancientdark:forest_soil,#4b3723,textures/blocks/forest_soil.png
+chernozem,soil,Chernozem,Чернозём,ancientdark:chernozem,#2c251c,textures/blocks/chernozem.png
+loam,soil,Loam,Суглинок,ancientdark:loam,#6f553a,textures/blocks/loam.png
+sandy_soil,soil,Sandy Soil,Песчаная почва,ancientdark:sandy_soil,#b8a173,textures/blocks/sandy_soil.png
+peat,soil,Peat,Торф,ancientdark:peat,#35281a,textures/blocks/peat.png
+clay_soil,soil,Clay Soil,Глинистая почва,ancientdark:clay_soil,#696762,textures/blocks/clay_soil.png
+rocky_soil,soil,Rocky Soil,Каменистый грунт,ancientdark:rocky_soil,#615747,textures/blocks/rocky_soil.png
+corrupted_soil,soil,Corrupted Soil,Искажённая почва,ancientdark:corrupted_soil,#4b374c,textures/blocks/corrupted_soil.png
+podzolic_soil,soil,Podzolic Soil,Подзолистая почва,ancientdark:podzolic_soil,#796c58,textures/blocks/podzolic_soil.png
+ancient_forest_soil,soil,Ancient Forest Soil,Почва древнего леса,ancientdark:ancient_forest_soil,#3b3e24,textures/blocks/ancient_forest_soil.png
+granite,rock,Granite,Гранит,ancientdark:granite,#867b75,textures/blocks/granite.png
+limestone,rock,Limestone,Известняк,ancientdark:limestone,#b2a98f,textures/blocks/limestone.png
+sandstone,rock,Sandstone,Песчаник,ancientdark:sandstone,#ac8554,textures/blocks/sandstone.png
+slate,rock,Slate,Сланец,ancientdark:slate,#48565f,textures/blocks/slate.png
+basalt,rock,Basalt,Базальт,ancientdark:basalt,#33393c,textures/blocks/basalt.png
+ancient_stone,rock,Ancient Stone,Древний камень,ancientdark:ancient_stone,#425b53,textures/blocks/ancient_stone.png
+corrupted_stone,rock,Corrupted Stone,Искажённый камень,ancientdark:corrupted_stone,#4d4057,textures/blocks/corrupted_stone.png
+river_sand,surface,River Sand,Речной песок,ancientdark:river_sand,#c2ae87,textures/blocks/river_sand.png
+wet_silt,surface,Wet Silt,Влажный ил,ancientdark:wet_silt,#4d4335,textures/blocks/wet_silt.png
+stone_chips,surface,Stone Chips,Каменная крошка,ancientdark:stone_chips,#766d60,textures/blocks/stone_chips.png
+forest_litter,surface,Forest Litter,Лесная подстилка,ancientdark:forest_litter,#69482a,textures/blocks/forest_litter.png
+moss,surface,Moss,Мох,ancientdark:moss,#3e5830,textures/blocks/moss.png
+dry_earth,surface,Dry Earth,Сухая земля,ancientdark:dry_earth,#b09a77,textures/blocks/dry_earth.png
+wet_earth,surface,Wet Earth,Влажная земля,ancientdark:wet_earth,#3a2f24,textures/blocks/wet_earth.png

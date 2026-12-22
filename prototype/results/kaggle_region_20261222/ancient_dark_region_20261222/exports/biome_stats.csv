@@ -1,0 +1,11 @@
+id,name_en,name_ru,cells,land_fraction,map_color
+old_deciduous_forest,Old Deciduous Forest,Старый лиственный лес,103457,0.27202475796824793,#55733b
+coniferous_forest,Coniferous Forest,Хвойный лес,33818,0.0889193893595427,#304c43
+meadows,Meadows,Луга,58271,0.15321490736796714,#8d9d54
+steppe,Steppe,Степь,49585,0.1303763652904644,#b09a5e
+rocky_highland,Rocky Highland,Каменистое нагорье,48322,0.12705549508048444,#8e8578
+mountain_valley,Mountain Valley,Горная долина,26019,0.06841308154668939,#657e66
+peat_bog,Peat Bog,Торфяное болото,16734,0.043999558269045703,#61573a
+swamp_forest,Swamp Forest,Заболоченный лес,13691,0.03599844342425629,#3d5849
+ancient_forest,Ancient Forest,Древний лес,19016,0.04999973706490816,#334c32
+corrupted_lands,Corrupted Lands,Искажённые земли,11409,0.029998264628393834,#70567a

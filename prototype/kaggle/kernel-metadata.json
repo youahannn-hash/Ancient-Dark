@@ -1,0 +1,17 @@
+{
+  "id": "youahan/ancient-dark-worldgen-prototype",
+  "title": "Ancient Dark Worldgen Prototype",
+  "code_file": "worldgen_prototype.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "youahan/ancient-dark-worldgen-src"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
