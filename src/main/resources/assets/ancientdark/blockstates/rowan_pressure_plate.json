@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "ancientdark:block/rowan_pressure_plate"
+    },
+    "powered=true": {
+      "model": "ancientdark:block/rowan_pressure_plate_down"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:alder_log",
+    "ancientdark:alder_wood",
+    "ancientdark:poplar_log",
+    "ancientdark:poplar_wood",
+    "ancientdark:rowan_log",
+    "ancientdark:rowan_wood",
+    "ancientdark:stripped_alder_log",
+    "ancientdark:stripped_alder_wood",
+    "ancientdark:stripped_poplar_log",
+    "ancientdark:stripped_poplar_wood",
+    "ancientdark:stripped_rowan_log",
+    "ancientdark:stripped_rowan_wood",
+    "ancientdark:stripped_yew_log",
+    "ancientdark:stripped_yew_wood",
+    "ancientdark:yew_log",
+    "ancientdark:yew_wood"
+  ]
+}

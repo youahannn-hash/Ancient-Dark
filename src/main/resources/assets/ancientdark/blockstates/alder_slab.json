@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ancientdark:block/alder_slab"
+    },
+    "type=double": {
+      "model": "ancientdark:block/alder_planks"
+    },
+    "type=top": {
+      "model": "ancientdark:block/alder_slab_top"
+    }
+  }
+}

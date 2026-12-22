@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=false": {
+      "model": "ancientdark:block/plain_grass_block"
+    },
+    "snowy=true": {
+      "model": "ancientdark:block/plain_grass_block"
+    }
+  }
+}

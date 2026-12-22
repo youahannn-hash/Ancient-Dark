@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    {
+      "item": "ancientdark:rowan_planks"
+    }
+  ],
+  "result": {
+    "item": "ancientdark:rowan_button"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "ancientdark:block/stripped_yew_log_top",
+    "side": "ancientdark:block/stripped_yew_log"
+  }
+}

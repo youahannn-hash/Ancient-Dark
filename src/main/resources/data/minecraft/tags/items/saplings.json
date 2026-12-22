@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:alder_sapling",
+    "ancientdark:poplar_sapling",
+    "ancientdark:rowan_sapling",
+    "ancientdark:yew_sapling"
+  ]
+}

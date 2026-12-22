@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:poplar_log",
+    "ancientdark:poplar_wood",
+    "ancientdark:stripped_poplar_log",
+    "ancientdark:stripped_poplar_wood"
+  ]
+}

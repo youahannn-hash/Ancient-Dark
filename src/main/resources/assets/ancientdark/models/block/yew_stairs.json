@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "ancientdark:block/yew_planks",
+    "side": "ancientdark:block/yew_planks",
+    "top": "ancientdark:block/yew_planks"
+  }
+}

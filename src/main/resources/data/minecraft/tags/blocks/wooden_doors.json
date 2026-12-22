@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:alder_door",
+    "ancientdark:poplar_door",
+    "ancientdark:rowan_door",
+    "ancientdark:yew_door"
+  ]
+}

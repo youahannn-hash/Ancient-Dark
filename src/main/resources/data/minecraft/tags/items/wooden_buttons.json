@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:alder_button",
+    "ancientdark:poplar_button",
+    "ancientdark:rowan_button",
+    "ancientdark:yew_button"
+  ]
+}

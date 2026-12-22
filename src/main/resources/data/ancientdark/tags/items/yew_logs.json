@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:stripped_yew_log",
+    "ancientdark:stripped_yew_wood",
+    "ancientdark:yew_log",
+    "ancientdark:yew_wood"
+  ]
+}

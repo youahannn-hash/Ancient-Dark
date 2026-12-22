@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ancientdark:block/rowan_log",
+    "side": "ancientdark:block/rowan_log"
+  }
+}

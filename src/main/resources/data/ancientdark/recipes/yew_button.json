@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    {
+      "item": "ancientdark:yew_planks"
+    }
+  ],
+  "result": {
+    "item": "ancientdark:yew_button"
+  }
+}

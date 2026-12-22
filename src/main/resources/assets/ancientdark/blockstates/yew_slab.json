@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ancientdark:block/yew_slab"
+    },
+    "type=double": {
+      "model": "ancientdark:block/yew_planks"
+    },
+    "type=top": {
+      "model": "ancientdark:block/yew_slab_top"
+    }
+  }
+}

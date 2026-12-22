@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:alder_pressure_plate",
+    "ancientdark:poplar_pressure_plate",
+    "ancientdark:rowan_pressure_plate",
+    "ancientdark:yew_pressure_plate"
+  ]
+}

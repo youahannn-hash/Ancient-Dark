@@ -27,7 +27,8 @@ Ancient Dark — масштабная модификация Minecraft в жан
 ### Техническая информация
 
 - Minecraft: 1.20.1
-- Mod Loader: Forge
+- Mod Loader: Forge 47.4.32
+- Дополнительная зависимость: TerraBlender 1.20.1-3.0.1.11
 - Проект: Ancient Dark
 
 ### Видение проекта
@@ -45,7 +46,17 @@ Ancient Dark — масштабная модификация Minecraft в жан
 
 ### Статус разработки
 
-На старте разработки в репозитории лежит только проектная документация. Кода, игровой сборки и публичного релиза нет. Целевая платформа: Minecraft 1.20.1, загрузчик Forge. Перечисленные возможности находятся на стадии проектирования.
+Мод собирается для Forge 1.20.1-47.4.32. В сборке 0.1.0 есть рыцарь-нежить и первый биом — «Обычная равнина». Остальные системы из списка ниже пока остаются в планах. Публичного релиза нет.
+
+### Текущее содержимое
+
+Биом `ancientdark:ordinary_plain` зарегистрирован через TerraBlender. В нём есть дёрн равнины и почва равнины.
+
+Растения: ковыль, сизый ситник, золотистая овсяница и алый клевер.
+
+Деревья: тис, тополь, ольха и рябина. У каждого вида два варианта генерации. Для каждого вида древесины добавлены бревно, древесина, обтёсанное бревно, обтёсанная древесина, доски, листва, саженец, лестница, плита, забор, ворота, нажимная плита, кнопка, дверь и люк.
+
+Добавлены вкладка Ancient Dark, рецепты, дроп, топливо для печей, теги и переводы на русский и английский языки.
 
 ### Планируемые системы
 
@@ -86,7 +97,8 @@ The world of Ancient Dark has to stand on its own as a fantasy universe. All gam
 ### Technical Information
 
 - Minecraft: 1.20.1
-- Mod Loader: Forge
+- Mod Loader: Forge 47.4.32
+- Additional dependency: TerraBlender 1.20.1-3.0.1.11
 - Project: Ancient Dark
 
 ### Project Vision
@@ -104,7 +116,17 @@ Ancient Dark is planned as a coherent world. Biomes, settlements, NPCs, alchemy,
 
 ### Development Status
 
-Development has started. At this stage, the repository contains project documentation only. There is no code, playable build, or public release. Target platform: Minecraft 1.20.1 with Forge. All listed features remain in planning.
+The mod builds for Forge 1.20.1-47.4.32. Build 0.1.0 contains the undead knight and the first biome, Ordinary Plain. The remaining systems below are still planned. There has been no public release.
+
+### Current Content
+
+The biome `ancientdark:ordinary_plain` is registered through TerraBlender. It has plain grass and plain soil.
+
+Plants: feather grass, blue sedge, golden fescue, and crimson clover.
+
+Trees: yew, poplar, alder, and rowan. Each species has two generation variants. Every wood set provides a log, wood, stripped log, stripped wood, planks, leaves, sapling, stairs, slab, fence, fence gate, pressure plate, button, door, and trapdoor.
+
+The build also adds the Ancient Dark creative tab, recipes, loot, furnace fuel values, tags, and Russian and English translations.
 
 ### Planned Systems
 

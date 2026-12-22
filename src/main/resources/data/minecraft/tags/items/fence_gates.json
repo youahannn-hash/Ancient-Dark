@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:alder_fence_gate",
+    "ancientdark:poplar_fence_gate",
+    "ancientdark:rowan_fence_gate",
+    "ancientdark:yew_fence_gate"
+  ]
+}

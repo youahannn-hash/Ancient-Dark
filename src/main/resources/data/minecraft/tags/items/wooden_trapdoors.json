@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ancientdark:alder_trapdoor",
+    "ancientdark:poplar_trapdoor",
+    "ancientdark:rowan_trapdoor",
+    "ancientdark:yew_trapdoor"
+  ]
+}

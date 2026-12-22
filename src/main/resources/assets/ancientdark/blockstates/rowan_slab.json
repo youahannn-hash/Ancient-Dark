@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ancientdark:block/rowan_slab"
+    },
+    "type=double": {
+      "model": "ancientdark:block/rowan_planks"
+    },
+    "type=top": {
+      "model": "ancientdark:block/rowan_slab_top"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ancientdark:block/poplar_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "ancientdark:block/poplar_log"
+    },
+    "axis=z": {
+      "model": "ancientdark:block/poplar_log_horizontal",
+      "x": 90
+    }
+  }
+}
